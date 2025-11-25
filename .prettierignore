@@ -1,0 +1,16 @@
+# dependencies
+node_modules
+
+# production
+dist
+build
+
+# misc
+.DS_Store
+*.log
+coverage
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
